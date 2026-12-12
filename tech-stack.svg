@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248" role="img" aria-labelledby="title desc">
+  <title id="title">Tecnologias e ferramentas</title>
+  <desc id="desc">Badges arredondados de tecnologias front-end, animações, back-end, mobile, desktop e infraestrutura.</desc>
+  <style>
+    .pill { animation: glow 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .pill:nth-of-type(2n) { animation-delay: .35s; }
+    .pill:nth-of-type(3n) { animation-delay: .7s; }
+    @keyframes glow {
+      0%, 100% { opacity: .92; filter: brightness(1); }
+      50% { opacity: 1; filter: brightness(1.18); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pill { animation: none; }
+    }
+    .heading { fill: #e6edf3; font: 700 15px Arial, sans-serif; }
+    .label { fill: #fff; font: 700 12px Arial, sans-serif; letter-spacing: 1px; }
+    .dark-label { fill: #111827; }
+  </style>
+
+  <g aria-label="Front-end">
+    <text class="heading" x="20" y="18">🌐 Front-end</text>
+    <g class="pill"><rect x="20" y="29" width="80" height="30" rx="15" fill="#e34f26"/><text class="label" x="60" y="48" text-anchor="middle">HTML5</text></g>
+    <g class="pill"><rect x="108" y="29" width="72" height="30" rx="15" fill="#1572b6"/><text class="label" x="144" y="48" text-anchor="middle">CSS3</text></g>
+    <g class="pill"><rect x="188" y="29" width="122" height="30" rx="15" fill="#f7df1e"/><text class="label dark-label" x="249" y="48" text-anchor="middle">JAVASCRIPT</text></g>
+    <g class="pill"><rect x="318" y="29" width="132" height="30" rx="15" fill="#007acc"/><text class="label" x="384" y="48" text-anchor="middle">TYPESCRIPT</text></g>
+    <g class="pill"><rect x="458" y="29" width="100" height="30" rx="15" fill="#20232a"/><text class="label" x="508" y="48" text-anchor="middle">⚛ REACT</text></g>
+    <g class="pill"><rect x="566" y="29" width="80" height="30" rx="15" fill="#7c3aed"/><text class="label" x="606" y="48" text-anchor="middle">⚡ VITE</text></g>
+    <g class="pill"><rect x="654" y="29" width="142" height="30" rx="15" fill="#38b2ac"/><text class="label" x="725" y="48" text-anchor="middle">TAILWIND CSS</text></g>
+    <g class="pill"><rect x="804" y="29" width="110" height="30" rx="15" fill="#dd0031"/><text class="label" x="859" y="48" text-anchor="middle">ANGULAR</text></g>
+  </g>
+
+  <g aria-label="Animações e Interfaces">
+    <text class="heading" x="20" y="78">🎭 Animações e Interfaces</text>
+    <g class="pill"><rect x="20" y="89" width="80" height="30" rx="15" fill="#88ce02"/><text class="label" x="60" y="108" text-anchor="middle">GSAP</text></g>
+    <g class="pill"><rect x="108" y="89" width="155" height="30" rx="15" fill="#0055ff"/><text class="label" x="185.5" y="108" text-anchor="middle">FRAMER MOTION</text></g>
+    <g class="pill"><rect x="271" y="89" width="90" height="30" rx="15" fill="#111827"/><text class="label" x="316" y="108" text-anchor="middle">MOTION</text></g>
+    <g class="pill"><rect x="369" y="89" width="105" height="30" rx="15" fill="#0b1220" stroke="#24344f"/><text class="label" x="421.5" y="108" text-anchor="middle">THREE.JS</text></g>
+  </g>
+
+  <g aria-label="Back-end, Banco de Dados e APIs">
+    <text class="heading" x="20" y="138">⚙ Back-end, Banco de Dados e APIs</text>
+    <g class="pill"><rect x="20" y="149" width="100" height="30" rx="15" fill="#339933"/><text class="label" x="70" y="168" text-anchor="middle">NODE.JS</text></g>
+    <g class="pill"><rect x="128" y="149" width="125" height="30" rx="15" fill="#316192"/><text class="label" x="190.5" y="168" text-anchor="middle">POSTGRESQL</text></g>
+    <g class="pill"><rect x="261" y="149" width="110" height="30" rx="15" fill="#3ecf8e"/><text class="label dark-label" x="316" y="168" text-anchor="middle">SUPABASE</text></g>
+    <g class="pill"><rect x="379" y="149" width="90" height="30" rx="15" fill="#3982ce"/><text class="label" x="424" y="168" text-anchor="middle">PRISMA</text></g>
+    <g class="pill"><rect x="477" y="149" width="80" height="30" rx="15" fill="#dc382d"/><text class="label" x="517" y="168" text-anchor="middle">REDIS</text></g>
+    <g class="pill"><rect x="565" y="149" width="70" height="30" rx="15" fill="#ed8b00"/><text class="label" x="600" y="168" text-anchor="middle">JAVA</text></g>
+    <g class="pill"><rect x="643" y="149" width="135" height="30" rx="15" fill="#6db33f"/><text class="label" x="710.5" y="168" text-anchor="middle">SPRING BOOT</text></g>
+  </g>
+
+  <g aria-label="Mobile, Desktop e Infraestrutura">
+    <text class="heading" x="20" y="198">📱 Mobile, Desktop e Infraestrutura</text>
+    <g class="pill"><rect x="20" y="209" width="100" height="30" rx="15" fill="#47848f"/><text class="label" x="70" y="228" text-anchor="middle">ELECTRON</text></g>
+    <g class="pill"><rect x="128" y="209" width="140" height="30" rx="15" fill="#20232a"/><text class="label" x="198" y="228" text-anchor="middle">REACT NATIVE</text></g>
+    <g class="pill"><rect x="276" y="209" width="80" height="30" rx="15" fill="#000020"/><text class="label" x="316" y="228" text-anchor="middle">EXPO</text></g>
+    <g class="pill"><rect x="364" y="209" width="110" height="30" rx="15" fill="#119eff"/><text class="label" x="419" y="228" text-anchor="middle">CAPACITOR</text></g>
+    <g class="pill"><rect x="482" y="209" width="90" height="30" rx="15" fill="#2496ed"/><text class="label" x="527" y="228" text-anchor="middle">DOCKER</text></g>
+    <g class="pill"><rect x="580" y="209" width="70" height="30" rx="15" fill="#f05032"/><text class="label" x="615" y="228" text-anchor="middle">GIT</text></g>
+    <g class="pill"><rect x="658" y="209" width="80" height="30" rx="15" fill="#fcc624"/><text class="label dark-label" x="698" y="228" text-anchor="middle">LINUX</text></g>
+    <g class="pill"><rect x="746" y="209" width="85" height="30" rx="15" fill="#0b1220" stroke="#24344f"/><text class="label" x="788.5" y="228" text-anchor="middle">▲ VERCEL</text></g>
+  </g>
+</svg>
